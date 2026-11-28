@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:network-scanner-mac}",
+            "name": "Debug NetworkScanner",
+            "target": "NetworkScanner",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug NetworkScanner"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:network-scanner-mac}",
+            "name": "Release NetworkScanner",
+            "target": "NetworkScanner",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release NetworkScanner"
+        }
+    ]
+}
